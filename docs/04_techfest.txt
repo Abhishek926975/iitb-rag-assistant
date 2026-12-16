@@ -1,0 +1,15 @@
+TECHFEST - IIT BOMBAY'S SCIENCE AND TECHNOLOGY FESTIVAL
+
+Techfest is the annual science and technology festival of IIT Bombay, organised by students. It is described as one of the largest science and technology festivals in Asia. It is held on the IIT Bombay campus in Powai and usually takes place in December (some years in January). Techfest 2022 was reported to have around 1.75 lakh visitors.
+The 2025 edition was the 29th edition. For 2026, one event listing gives December 16 to 18, 2026. Always confirm the exact dates, schedule and venues on the official website, techfest.org.
+
+WHAT HAPPENS AT TECHFEST
+Competitions: robotics, coding, hackathons, AI and machine learning contests and other technical challenges, some with zonal rounds held at other cities before the finals at IIT Bombay.
+Workshops: hands-on training sessions for school and college students in areas such as AI, robotics and other technologies. The festival has launched a flagship workshop series where participants learn by building.
+Exhibitions, lectures and talks by speakers from industry and academia, and shows and demos of new technology.
+
+EXAMPLE WORKSHOP (from a participant's registration brief)
+An immersive 2-day offline training at the IIT Bombay campus covering the spectrum of modern AI: deep learning and vision systems, Generative AI, RAG (retrieval-augmented generation) and agentic workflows. Topics include foundational neural networks, multimodal reasoning, tool calling and multi-agent orchestration, with the goal of building and deploying real-world AI applications.
+
+TIPS FOR PARTICIPANTS
+Carry your registration confirmation and a college ID. Bring a laptop, charger and power bank if the workshop needs them. Install required software beforehand because venue Wi-Fi can be slow. Reach the campus early because Mumbai traffic around Powai is unpredictable.
