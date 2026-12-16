@@ -53,6 +53,17 @@ def get_client() -> OpenAI:
 
 client = get_client()
 
+
+@st.cache_resource(show_spinner="Setting up the knowledge base (first start only)...")
+def ensure_index() -> int:
+    """On a fresh server the vector store is empty, so index the docs folder once."""
+    if ra.collection.count() == 0 and Path("docs").is_dir():
+        ra.ingest("docs")
+    return ra.collection.count()
+
+
+ensure_index()
+
 SYSTEM_PROMPT = (
     "You are the IIT Bombay Assistant, a friendly guide to IIT Bombay and Techfest. "
     "For any question about IIT Bombay, call search_docs first (you may search more than once "
@@ -297,5 +308,3 @@ if prompt:
             st.error(f"Error: {e}")
             del st.session_state.history[checkpoint:]  # drop the failed turn so the chat can continue
             st.session_state.messages.pop()
-
-
